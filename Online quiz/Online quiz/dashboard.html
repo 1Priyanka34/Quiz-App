@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Dashboard</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f0f2f5; margin: 0; }
+        .container { text-align: center; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 350px; }
+        h1 { color: #333; }
+        .instructions { text-align: left; margin: 20px 0; font-size: 14px; color: #666; }
+        button { background-color: #007bff; color: white; border: none; padding: 12px 25px; border-radius: 6px; font-size: 16px; cursor: pointer; transition: 0.3s; width: 100%; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome!</h1>
+        <div class="instructions">
+            <h3>Instructions:</h3>
+            <ul>
+                <li>15 JavaScript questions.</li>
+                <li>15 minutes total time.</li>
+                <li>Timer persists on refresh.</li>
+            </ul>
+        </div>
+        <!-- Redirects to your question page -->
+        <button onclick="location.href='questionpage.html' "> Start Quiz </button>
+    </div>
+</body>
+</html>

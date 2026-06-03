@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="container"
+        style="height: 100vh; display: flex; justify-content: center; align-items: center; width: 100%;">
+        <form action="JavaScript:void(0)" class="border border-5 border-dark p-4 w-50" onsubmit="handleSubmit()">
+            <div class="mb-3">
+                <label class="fs-6 fw-bold fst-italic mb-2" for="email"> Email </label>
+                <input type="text" class="form-control" id="email">
+            </div>
+            <div class="mb-3">
+                <label class="fs-6 fw-bold fst-italic mb-2" for="password"> Password </label>
+                <input type="text" class="form-control" id="password">
+            </div>
+            <div class="mb-3">
+                <input type="submit" class="btn btn-dark" value="Login">
+            </div>
+
+        </form>
+    </div>
+
+    <script>
+        let data = localStorage.getItem("reg")
+
+        data = JSON.parse(data);
+
+
+
+        function handleSubmit() {
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            if (email == data.email && password == data.password) {
+                    alert("Login Success")
+                    location.href = "dashboard.html";
+            }
+        }
+
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

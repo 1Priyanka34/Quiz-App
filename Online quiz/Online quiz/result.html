@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Results</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; }
+        .result-container { border: 1px solid #ccc; padding: 20px; display: inline-block; border-radius: 10px; }
+        .stat { margin: 10px 0; font-size: 1.2rem; }
+        #score { color: green; font-weight: bold; font-size: 1.5rem; }
+    </style>
+</head>
+<body>
+    <div class="result-container">
+        <h1>Quiz Completed!</h1>
+        <div class="stat">Total Questions: <span id="total-qs">0</span></div>
+        <div class="stat">Attempted: <span id="attempted-qs">0</span></div>
+        <div class="stat">Not Attempted: <span id="unattempted-qs">0</span></div>
+        <hr>
+        <div class="stat">Final Score: <span id="score">0</span></div>
+        <!-- <button onclick="window.location.href='index.html'">Restart Quiz</button> -->
+    </div>
+
+    <script>
+        // Retrieve data using getItem
+        const score = localStorage.getItem('score') || 0;
+        const total = localStorage.getItem('total') || 0;
+        const attempted = localStorage.getItem('attempted') || 0;
+        const unattempted = localStorage.getItem('unattempted') || 0;
+
+        // Display on page
+        document.getElementById('score').innerText = score;
+        document.getElementById('total-qs').innerText = total;
+        document.getElementById('attempted-qs').innerText = attempted;
+        document.getElementById('unattempted-qs').innerText = unattempted;
+    </script>
+</body>
+</html>
